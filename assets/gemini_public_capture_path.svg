@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
+  <title id="title">Standard Public Capture Path</title>
+  <desc id="desc">Diagram showing a third-party app making a standard public capture request and receiving public camera output through SurfaceTexture or ImageReader.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#b4473d"/>
+    </marker>
+    <style>
+      .bg{fill:#f8f7f2}.box{fill:#fff;stroke:#d9ddd5;stroke-width:2}.main{stroke:#b4473d}.t{font:600 21px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#171916}.s{font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#5f655f}.h{font:700 24px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#171916}.line{stroke:#b4473d;stroke-width:4;fill:none;marker-end:url(#arrow)}.note{fill:#fff4f2;stroke:#efc1bb}
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="520" rx="18"/>
+  <text x="42" y="58" class="h">Standard Public Capture Path</text>
+  <text x="42" y="86" class="s">Instagram can request real captures, but through public stream endpoints.</text>
+
+  <rect class="box main" x="50" y="172" width="170" height="86" rx="12"/>
+  <text x="76" y="205" class="t">Standard</text>
+  <text x="76" y="231" class="t">capture request</text>
+  <text x="76" y="250" class="s">public API only</text>
+
+  <rect class="box" x="270" y="172" width="170" height="86" rx="12"/>
+  <text x="304" y="205" class="t">Camera</text>
+  <text x="304" y="231" class="t">framework</text>
+  <text x="304" y="250" class="s">validates request</text>
+
+  <rect class="box" x="490" y="172" width="176" height="86" rx="12"/>
+  <text x="522" y="205" class="t">Standard</text>
+  <text x="522" y="231" class="t">stream output</text>
+  <text x="522" y="250" class="s">preview or still</text>
+
+  <rect class="box" x="718" y="172" width="158" height="86" rx="12"/>
+  <text x="744" y="205" class="t">Buffer</text>
+  <text x="744" y="231" class="t">handoff</text>
+  <text x="744" y="250" class="s">Queue / Gralloc</text>
+
+  <rect class="box" x="268" y="340" width="204" height="88" rx="12"/>
+  <text x="302" y="374" class="t">App endpoints</text>
+  <text x="302" y="400" class="s">SurfaceTexture</text>
+  <text x="302" y="420" class="s">ImageReader</text>
+
+  <rect class="box main" x="548" y="340" width="230" height="88" rx="12"/>
+  <text x="588" y="374" class="t">Instagram result</text>
+  <text x="588" y="400" class="s">filter, encode, upload</text>
+  <text x="588" y="420" class="s">from public stream data</text>
+
+  <path class="line" d="M220 215 H262"/>
+  <path class="line" d="M440 215 H482"/>
+  <path class="line" d="M666 215 H710"/>
+  <path class="line" d="M797 258 C780 318 550 325 474 369"/>
+  <path class="line" d="M472 384 H540"/>
+
+  <rect class="note" x="44" y="326" width="180" height="78" rx="10"/>
+  <text x="65" y="358" class="t">Not wrong</text>
+  <text x="65" y="383" class="s">just constrained by</text>
+  <text x="65" y="403" class="s">the public contract</text>
+</svg>
